@@ -1,9 +1,9 @@
-import React from "react";
+import { React } from "react";
 import TiltCard from "./ProductCard.jsx";
 import mockData from "../mockdata.js";
 
-const ProductCardList = () => {
-  const products = mockData?.Products || [];
+const ProductCardList = ({ products: propProducts }) => {
+  const products = propProducts ?? mockData?.Products ?? [];
 
   return (
     <div className="px-4 py-12 bg-gradient-to-bm bg-black">

@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import { motion as Motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
+import mockData from "../mockdata.js";
+import slugify from "../utils/slugify";
 
 // Reusable NavLink with underline animation
 const NavLink = ({ children, to = "/" }) => (
@@ -29,18 +31,10 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Product dropdown items
-  const services = [
-    "Murals",
-    "Idols",
-    "Temples",
-    "Fiber Art",
-    "Tulsi Planter",
-    "Fountains",
-    "Wash Basin",
-    "Pergola & Benches",
-    "Flooring",
-  ];
+  // Product dropdown items (derived from mock data for exact matches)
+  const services = Array.from(
+    new Set((mockData?.Products || []).map((p) => p.title))
+  );
 
   // Flooring dropdown items
   const flooringItems = [
@@ -115,9 +109,7 @@ export default function Navbar() {
                     {services.map((item, index) => (
                       <Link
                         key={item}
-                        to={`/products/${item
-                          .toLowerCase()
-                          .replace(/\s+/g, "-")}`}
+                        to={`/products/${slugify(item)}`}
                         className="block px-4 py-2 hover:bg-accent hover:text-black"
                       >
                         {item}
@@ -163,9 +155,7 @@ export default function Navbar() {
                     {flooringItems.map((item, index) => (
                       <Link
                         key={item}
-                        to={`/flooring/${item
-                          .toLowerCase()
-                          .replace(/\s+/g, "-")}`}
+                        to={`/flooring/${slugify(item)}`}
                         className="block px-4 py-2 hover:bg-accent hover:text-black"
                       >
                         {item}
@@ -213,6 +203,11 @@ export default function Navbar() {
                 Home
               </Link>
 
+              {/* Products — direct mobile link */}
+              <Link to="/products" className="block">
+                Products
+              </Link>
+
               {/* PRODUCT — mobile accordion */}
               <div>
                 <button
@@ -243,9 +238,13 @@ export default function Navbar() {
                       className="pl-4 mt-2 space-y-2 overflow-hidden"
                     >
                       {services.map((item) => (
-                        <p key={item} className="block py-1 text-sm opacity-90">
+                        <Link
+                          key={item}
+                          to={`/products/${slugify(item)}`}
+                          className="block py-1 text-sm opacity-90"
+                        >
                           {item}
-                        </p>
+                        </Link>
                       ))}
                     </Motion.div>
                   )}
@@ -282,9 +281,13 @@ export default function Navbar() {
                       className="pl-4 mt-2 space-y-2 overflow-hidden"
                     >
                       {flooringItems.map((item) => (
-                        <p key={item} className="block py-1 text-sm opacity-90">
+                        <Link
+                          key={item}
+                          to={`/flooring/${slugify(item)}`}
+                          className="block py-1 text-sm opacity-90"
+                        >
                           {item}
-                        </p>
+                        </Link>
                       ))}
                     </Motion.div>
                   )}

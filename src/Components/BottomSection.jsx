@@ -5,6 +5,8 @@ import {
   FaInstagram,
   FaPinterest,
 } from "react-icons/fa";
+import { Link } from "react-router-dom";
+import slugify from "../utils/slugify";
 const BottomCard = () => {
   return (
     <footer className="w-full bg-white py-16">
@@ -30,51 +32,30 @@ const BottomCard = () => {
           </h3>
 
           <ul className="space-y-2 text-gray-600">
-            <li>
-              <a href="#" className="hover:text-accent">
-                Murals
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Idols
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Temple
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Fiber Art
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Tulsi Planter
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Fountains
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Wash Basin
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Pergola and Benches
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-accent">
-                Flooring
-              </a>
-            </li>
+            {[
+              "Murals",
+              "Idols",
+              "Temple",
+              "Fiber Art",
+              "Tulsi Planter",
+              "Fountains",
+              "Wash Basin",
+              "Pergola and Benches",
+              "Flooring",
+            ].map((name) => (
+              <li key={name}>
+                <Link
+                  to={
+                    name === "Flooring"
+                      ? "/flooring"
+                      : `/products/${slugify(name)}`
+                  }
+                  className="hover:text-accent"
+                >
+                  {name}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 

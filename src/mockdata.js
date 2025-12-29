@@ -258,5 +258,25 @@ const mockData = {
         "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
     },
   ],
+  idolsData: [
+    {
+      id: uuidv4(),
+      title: "Ganesha Idol",
+      image:
+        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
+    },
+    {
+      id: uuidv4(),
+      title: "Ganesha Idol",
+      image:
+        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
+    },
+    {
+      id: uuidv4(),
+      title: "Ganesha IdolS",
+      image:
+        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
+    },
+  ],
 };
 export default mockData;

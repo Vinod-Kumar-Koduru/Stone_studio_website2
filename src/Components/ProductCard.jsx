@@ -1,12 +1,21 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import { useNavigate } from "react-router-dom";
+import slugify from "../utils/slugify";
 
 const TiltCard = ({ CardDetails }) => {
   const { image, title, description } = CardDetails;
 
   const [showDetails, setShowDetails] = useState(false);
+  const navigate = useNavigate();
 
   const toggleMobile = () => setShowDetails(!showDetails);
+
+  const goToDetail = (e) => {
+    e.stopPropagation();
+    // Navigate to the products list filtered by slugified product title
+    navigate(`/products/${slugify(CardDetails.title)}`);
+  };
 
   return (
     <motion.li
@@ -41,7 +50,10 @@ const TiltCard = ({ CardDetails }) => {
       >
         <h1 className="text-xl font-semibold mb-2 drop-shadow-lg">{title}</h1>
         <p className="text-sm opacity-90 drop-shadow-lg">{description}</p>
-        <button className="mt-3 bg-accent px-4 py-2 rounded-xl shadow-lg">
+        <button
+          onClick={goToDetail}
+          className="mt-3 bg-accent px-4 py-2 rounded-xl shadow-lg"
+        >
           More
         </button>
       </motion.div>

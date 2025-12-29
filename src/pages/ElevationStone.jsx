@@ -9,7 +9,7 @@ const ElevationStone = () => {
       <Navbar />
 
       {/* HERO */}
-      <section className="relative h-[40vh] lg:h-[100vh] bg-black">
+      <section className="relative h-[40vh] lg:h-screen bg-black">
         <div className="absolute inset-0 bg-[url('https://res.cloudinary.com/dl4viyuwh/image/upload/v1765871595/Rustic-natural-stone-facades_s4cpx4.jpg')] bg-cover bg-center" />
         <div className="absolute inset-0 bg-black/60" />
 
