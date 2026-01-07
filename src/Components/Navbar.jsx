@@ -8,7 +8,7 @@ import slugify from "../utils/slugify";
 // Reusable NavLink with underline animation
 const NavLink = ({ children, to = "/" }) => (
   <Link to={to} className="relative inline-block">
-    <Motion.span className="px-1 hover:text-accent hover:underline sm:text-sm">
+    <Motion.span className="hover:text-accent hover:underline sm:text-sm lg:text-base">
       {children}
     </Motion.span>
   </Link>

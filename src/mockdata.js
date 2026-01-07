@@ -23,7 +23,7 @@ const mockData = {
   Products: [
     {
       id: uuidv4(),
-      title: "MURALS",
+      title: "Murals",
       image:
         "https://res.cloudinary.com/dl4viyuwh/image/upload/v1764335669/IMG-20251128-WA0012_acgnhu.jpg",
       buttonText: "Contact",
@@ -33,7 +33,7 @@ const mockData = {
     },
     {
       id: uuidv4(),
-      title: "IDOLS",
+      title: "Idols",
       image:
         "https://res.cloudinary.com/dl4viyuwh/image/upload/v1764338967/SmartSelect_20230709_150937_Chrome_2_qion0y.jpg",
       buttonText: "Contact",
@@ -53,7 +53,7 @@ const mockData = {
     },
     {
       id: uuidv4(),
-      title: "FIBER ART",
+      title: "Fiber Art",
       image:
         "https://res.cloudinary.com/dl4viyuwh/image/upload/v1764335331/IMG-20251128-WA0015_piyksd.jpg",
       buttonText: "Contact",
@@ -63,7 +63,7 @@ const mockData = {
     },
     {
       id: uuidv4(),
-      title: "FOUNTAINS",
+      title: "Fountains",
       image:
         "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1763818007/fountain_oztzmk.jpg",
       buttonText: "Contact",
@@ -73,7 +73,7 @@ const mockData = {
     },
     {
       id: uuidv4(),
-      title: "TULSI PLANTER",
+      title: "Tulsi Planter",
       image:
         "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1763817717/tulsi_fqdhn6.jpg",
       buttonText: "Contact",
@@ -83,7 +83,7 @@ const mockData = {
     },
     {
       id: uuidv4(),
-      title: "MODERN ARTS",
+      title: "Modern Arts",
       image:
         "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1763817716/modern_art_ioluki.webp",
       buttonText: "Contact",
@@ -93,7 +93,7 @@ const mockData = {
     },
     {
       id: uuidv4(),
-      title: "SCUPLTURES",
+      title: "Sculptures",
       image:
         "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1763817716/buddha_b1mpqn.jpg",
       buttonText: "Contact",
@@ -123,13 +123,895 @@ const mockData = {
     },
     {
       id: uuidv4(),
-      title: "Flooring",
+      title: "Mosaic",
       image:
-        "https://res.cloudinary.com/deaijw2yr/image/upload/v1764681246/Untitled-3-1-Picsart-AiImageEnhancer_dedcyt.jpg",
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767707800/mosaic_m1sqeb.jpg",
       buttonText: "Contact",
       description:
-        "It brings you sophisticated natural stone flooring that redefines rustic luxury, blending raw, earthy textures with contemporary finesse",
-      alt: "Flooring",
+        "Mosaic adds timeless elegance to a home by blending colors, patterns, and textures into artistic surfaces that enhance beauty and character.",
+      alt: "Mosaic",
+    },
+  ],
+  ProductListItems: [
+    {
+      id: uuidv4(),
+      title: "murals",
+      displayImgurl:
+        "https://res.cloudinary.com/deaijw2yr/image/upload/v1767698172/IMG-20260106-WA0000_ykwjzm.jpg",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Shiva Mural",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767614592/7_zwhbmh.png",
+          alt: "Shiva Mural",
+        },
+        {
+          id: uuidv4(),
+          title: "RadhaKrishna Mural",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013429/2_hkvf7c.png",
+          alt: "RadhaKrishna Mural",
+        },
+        {
+          id: uuidv4(),
+          title: "Balaji Mural",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013434/3_wehuiz.png",
+          alt: "Balaji Mural",
+        },
+        {
+          id: uuidv4(),
+          title: "Hanuman Mural",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767614581/4_pjvzgr.png",
+          alt: "Hanuman Mural",
+        },
+        {
+          id: uuidv4(),
+          title: "Abstract Mural",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013428/5_tzwj3f.png",
+          alt: "Abstract Mural",
+        },
+        {
+          id: uuidv4(),
+          title: "Ganesh Mural",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013441/6_dipru4.png",
+          alt: "Ganesh Mural",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "idols",
+      displayImgurl:
+        "https://res.cloudinary.com/deaijw2yr/image/upload/v1767426224/Gemini_Generated_Image_n2gk81n2gk81n2gk_libm97.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Small Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1764338967/SmartSelect_20230709_150937_Chrome_2_qion0y.jpg",
+          alt: "Small Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425372/SmartSelect_20230710_093543_Chrome_2_mcecaa.jpg",
+          alt: "Standing Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425370/SmartSelect_20230708_111500_Chrome_2_gmruz5.jpg",
+          alt: "Standing Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425370/SmartSelect_20230709_151137_Chrome_2_vxyr2r.jpg",
+          alt: "Standing Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425370/SmartSelect_20230709_170737_Chrome_2_o6p25z.jpg",
+          alt: "Standing Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425371/SmartSelect_20230709_172502_Chrome_2_updmvx.jpg",
+          alt: "Standing Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425371/SmartSelect_20230708_135820_Chrome_ikb5kt.jpg",
+          alt: "Standing Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425371/SmartSelect_20230709_173338_Chrome_2_djyjcv.jpg",
+          alt: "Standing Ganesh",
+        },
+        {
+          id: uuidv4(),
+          title: "Standing Ganesh",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1767425371/SmartSelect_20230710_093857_Chrome_3_epsxhv.jpg",
+          alt: "Standing Ganesh",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Temple",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767699849/ChatGPT_Image_Jan_6_2026_05_11_18_PM_pei6kf.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Mini Temple",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767623049/2_s5lgdk.png",
+          alt: "Mini Temple",
+        },
+        {
+          id: uuidv4(),
+          title: "Mini Temple",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767623048/5_zdugwo.png",
+          alt: "Mini Temple",
+        },
+        {
+          id: uuidv4(),
+          title: "Mini Temple",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767623048/ChatGPT_Image_Jan_5_2026_07_31_39_PM_kutzkl.png",
+          alt: "Mini Temple",
+        },
+        {
+          id: uuidv4(),
+          title: "Mini Temple",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767623048/4_kyenre.png",
+          alt: "Mini Temple",
+        },
+        {
+          id: uuidv4(),
+          title: "Mini Temple",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767623047/ChatGPT_Image_Jan_5_2026_07_53_04_PM_mmnmun.png",
+          alt: "Mini Temple",
+        },
+        {
+          id: uuidv4(),
+          title: "Mini Temple",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767623046/3_hbrpjt.png",
+          alt: "Mini Temple",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "fiber art",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767700353/ChatGPT_Image_Jan_6_2026_05_22_18_PM_qhu024.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Ganesh Relief",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013718/1_jdxogz.png",
+          alt: "Ganesh Relief",
+        },
+        {
+          id: uuidv4(),
+          title: "Balaji Relief",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013720/2_idpfgx.png",
+          alt: "Balaji Relief",
+        },
+        {
+          id: uuidv4(),
+          title: "Balaji Relief",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013721/3_yxl7tg.png",
+          alt: "Balaji Relief",
+        },
+        {
+          id: uuidv4(),
+          title: "Ganesh Relief",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767618318/5_roqxxf.jpg",
+          alt: "Ganesh Relief",
+        },
+        {
+          id: uuidv4(),
+          title: "Ganesh Relief",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013721/5_uvrmxz.png",
+          alt: "Ganesh Relief",
+        },
+        {
+          id: uuidv4(),
+          title: "Radhakrishna Relief",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767013723/6_w1s7ls.png",
+          alt: "Radhakrishna Relief",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "fountains",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767700921/ChatGPT_Image_Jan_6_2026_05_31_05_PM_trmzsu.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Garden Fountain",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767618781/4_jf3ku7.jpg",
+          alt: "Garden Fountain",
+        },
+        {
+          id: uuidv4(),
+          title: "Garden Fountain",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767618781/2_qrg2i1.jpg",
+          alt: "Garden Fountain",
+        },
+        {
+          id: uuidv4(),
+          title: "Garden Fountain",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767618781/3_jxrsp1.jpg",
+          alt: "Garden Fountain",
+        },
+        {
+          id: uuidv4(),
+          title: "Garden Fountain",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767618786/6_wqnhtt.png",
+          alt: "Garden Fountain",
+        },
+        {
+          id: uuidv4(),
+          title: "Garden Fountain",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767618784/5_pwqbxi.png",
+          alt: "Garden Fountain",
+        },
+        {
+          id: uuidv4(),
+          title: "Garden Fountain",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767619132/7_jcgm9n.jpg",
+          alt: "Garden Fountain",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "tulsi planter",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767690863/ChatGPT_Image_Jan_6_2026_02_42_15_PM_pibp8x.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Tulsi Kot",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767619243/4_fku4oi.png",
+          alt: "Tulsi Kot",
+        },
+        {
+          id: uuidv4(),
+          title: "Tulsi Kot",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767619243/2_epcfva.jpg",
+          alt: "Tulsi Kot",
+        },
+        {
+          id: uuidv4(),
+          title: "Tulsi Kot",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767619244/5_twjq8a.jpg",
+          alt: "Tulsi Kot",
+        },
+        {
+          id: uuidv4(),
+          title: "Tulsi Kot",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767619244/6_ax7cxu.jpg",
+          alt: "Tulsi Kot",
+        },
+        {
+          id: uuidv4(),
+          title: "Tulsi Kot",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767619241/1_touguw.jpg",
+          alt: "Tulsi Kot",
+        },
+        {
+          id: uuidv4(),
+          title: "Tulsi Kot",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767619244/3_rjtlo5.jpg",
+          alt: "Tulsi Kot",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "modern arts",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1763817716/modern_art_ioluki.webp",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Minimal Ganesha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767180360/1111_yfcgqr.jpg",
+          alt: "Minimal Ganesha",
+        },
+        {
+          id: uuidv4(),
+          title: "Minimal Ganesha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767180360/2222_dh6pmk.jpg",
+          alt: "Minimal Ganesha",
+        },
+        {
+          id: uuidv4(),
+          title: "Minimal Ganesha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767180359/3333_sptyiq.jpg",
+          alt: "Minimal Ganesha",
+        },
+        {
+          id: uuidv4(),
+          title: "Minimal Ganesha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767180359/4444_qs616l.jpg",
+          alt: "Minimal Ganesha",
+        },
+        {
+          id: uuidv4(),
+          title: "handmade Moderan Art",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620114/7777_arfkme.jpg",
+          alt: "handmade Moderan Art",
+        },
+        {
+          id: uuidv4(),
+          title: "Minimal Ganesha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767180365/6666_r0pvhm.jpg",
+          alt: "Minimal Ganesha",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "sculptures",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767701564/ChatGPT_Image_Jan_6_2026_05_42_02_PM_hvw2j0.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Meditation Buddha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620274/1_y9ogf3.jpg",
+          alt: "Meditation Buddha",
+        },
+        {
+          id: uuidv4(),
+          title: "Meditation Buddha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620275/2_yi0h39.jpg",
+          alt: "Meditation Buddha",
+        },
+        {
+          id: uuidv4(),
+          title: "Meditation Buddha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620277/3_o7u94q.jpg",
+          alt: "Meditation Buddha",
+        },
+        {
+          id: uuidv4(),
+          title: "Meditation Buddha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620279/4_eectmu.jpg",
+          alt: "Meditation Buddha",
+        },
+        {
+          id: uuidv4(),
+          title: "Meditation Buddha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620321/6_yt38wy.jpg",
+          alt: "Meditation Buddha",
+        },
+        {
+          id: uuidv4(),
+          title: "Meditation Buddha",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620318/5_wizckn.jpg",
+          alt: "Meditation Buddha",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Pergolas & Benches",
+      displayImgurl:
+        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1764334500/garden-pergola-seating-Picsart-AiImageEnhancer_qnjipb.jpg",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Stone Pergola",
+          image:
+            "https://res.cloudinary.com/dl4viyuwh/image/upload/v1764334500/garden-pergola-seating-Picsart-AiImageEnhancer_qnjipb.jpg",
+          alt: "Stone Pergola",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Pergola",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620510/4_ousg4h.jpg",
+          alt: "Stone Pergola",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Pergola",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620504/1_ztq7mr.jpg",
+          alt: "Stone Pergola",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Pergola",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620514/6_j7tz8k.jpg",
+          alt: "Stone Pergola",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Pergola",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620508/3_ccjpnm.jpg",
+          alt: "Stone Pergola",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Pergola",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620505/2_axrnwh.jpg",
+          alt: "Stone Pergola",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Wash Basin",
+      displayImgurl:
+        "https://res.cloudinary.com/deaijw2yr/image/upload/v1764682658/Screenshot_2025-12-02_190212-Picsart-AiImageEnhancer_dkrmlv.jpg",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Stone Basin",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620702/1_hkf2mo.jpg",
+          alt: "Stone Basin",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Basin",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620705/3_gvfjfc.jpg",
+          alt: "Stone Basin",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Basin",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620708/4_gosuh9.png",
+          alt: "Stone Basin",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Basin",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620708/2_wrj2ql.png",
+          alt: "Stone Basin",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Basin",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620714/6_kby3x0.png",
+          alt: "Stone Basin",
+        },
+        {
+          id: uuidv4(),
+          title: "Stone Basin",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767620715/5_mfjefb.png",
+          alt: "Stone Basin",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Mosaic",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767702311/ChatGPT_Image_Jan_6_2026_05_54_11_PM_mbk8ov.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Mosaic",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767702521/1_ztzhr3.jpg",
+          alt: "Mosaic",
+        },
+        {
+          id: uuidv4(),
+          title: "Mosaic",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767702522/2_afzrzp.jpg",
+          alt: "Mosaic",
+        },
+        {
+          id: uuidv4(),
+          title: "Mosaic",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767702523/3_yl8pnu.jpg",
+          alt: "Mosaic",
+        },
+        {
+          id: uuidv4(),
+          title: "Mosaic",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767702523/4_banaiz.jpg",
+          alt: "Mosaic",
+        },
+        {
+          id: uuidv4(),
+          title: "Mosaic",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767702523/6_gieyg9.jpg",
+          alt: "Mosaic",
+        },
+        {
+          id: uuidv4(),
+          title: "Mosaic",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767702523/5_yozfc7.jpg",
+          alt: "Mosaic",
+        },
+      ],
+    },
+  ],
+  FlooringListItems: [
+    {
+      id: uuidv4(),
+      title: "hand Made Tiles",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767773573/handmade_tiles_desktop_hd_a2rysy.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Hand Made Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770247/6_rz4qzv.png",
+          alt: "Hand Made Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Hand Made Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770246/5_rpbwa5.jpg",
+          alt: "Hand Made Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Hand Made Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770246/1_muoy5q.png",
+          alt: "Hand Made Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Hand Made Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770248/2_oibveq.png",
+          alt: "Hand Made Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Hand Made Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770245/4_qbzhin.jpg",
+          alt: "Hand Made Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Hand Made Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770245/3_osby6b.jpg",
+          alt: "Hand Made Tiles",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Natural Stone Flooring",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767773412/natural_stone_flooring_desktop_hd_qrwvof.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Natural Stone Floor",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770726/6_gpe1c2.jpg",
+          alt: "Natural Stone Floor",
+        },
+        {
+          id: uuidv4(),
+          title: "Natural Stone Floor",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770724/3_w3ejuu.jpg",
+          alt: "Natural Stone Floor",
+        },
+        {
+          id: uuidv4(),
+          title: "Natural Stone Floor",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770725/1_oxzqmk.jpg",
+          alt: "Natural Stone Floor",
+        },
+        {
+          id: uuidv4(),
+          title: "Natural Stone Floor",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770725/4_dwkpcn.jpg",
+          alt: "Natural Stone Floor",
+        },
+        {
+          id: uuidv4(),
+          title: "Natural Stone Floor",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770724/2_lif9do.jpg",
+          alt: "Natural Stone Floor",
+        },
+        {
+          id: uuidv4(),
+          title: "Natural Stone Floor",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770724/2_lif9do.jpg",
+          alt: "Natural Stone Floor",
+        },
+        {
+          id: uuidv4(),
+          title: "Natural Stone Floor",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767770724/5_iuv73w.jpg",
+          alt: "Natural Stone Floor",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Terrazo",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767773765/terrazzo_floor_desktop_hd_jq7bbv.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Terrazo Flooring",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772019/f_f2smd0.png",
+          alt: "Terrazo Flooring",
+        },
+        {
+          id: uuidv4(),
+          title: "Terrazo Flooring",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772018/e_imriqh.png",
+          alt: "Terrazo Flooring",
+        },
+        {
+          id: uuidv4(),
+          title: "Terrazo Flooring",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772019/d_ahkt5e.png",
+          alt: "Terrazo Flooring",
+        },
+        {
+          id: uuidv4(),
+          title: "Terrazo Flooring",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772018/b_fb0uop.png",
+          alt: "Terrazo Flooring",
+        },
+        {
+          id: uuidv4(),
+          title: "Terrazo Flooring",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772018/a_nxtll2.png",
+          alt: "Terrazo Flooring",
+        },
+        {
+          id: uuidv4(),
+          title: "Terrazo Flooring",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772018/c_lifjss.png",
+          alt: "Terrazo Flooring",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Bathroom Tiles",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767773960/bathroom_tiles_desktop_hd_lds8is.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Bath Room Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772193/3_nblc5w.jpg",
+          alt: "Bath Room Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Bath Room Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772193/5_kvu7id.jpg",
+          alt: "Bath Room Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Bath Room Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772194/6_me5gn7.png",
+          alt: "Bath Room Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Bath Room Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772192/2_uvv4bv.jpg",
+          alt: "Bath Room Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Bath Room Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772192/4_cmoztn.jpg",
+          alt: "Bath Room Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Bath Room Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772192/1_zfhp6j.jpg",
+          alt: "Bath Room Tiles",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Flooring Tiles",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767774293/flooring_tiles_room_desktop_hd_zcep1u.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772496/6_gfxpme.jpg",
+          alt: "Flooring Floor Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772495/5_ajt1i8.jpg",
+          alt: "Flooring Floor Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772494/3_iyhkyq.jpg",
+          alt: "Flooring Floor Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772494/4_s93szn.jpg",
+          alt: "Flooring Floor Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772494/2_fuv6co.jpg",
+          alt: "Flooring Floor Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772494/1_uafejo.jpg",
+          alt: "Flooring Floor Tiles",
+        },
+      ],
+    },
+    {
+      id: uuidv4(),
+      title: "Flooring Wooden Tiles",
+      displayImgurl:
+        "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767774510/wooden_floor_desktop_hd_riuba8.png",
+      items: [
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Wodden Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772718/6_vqt1gb.jpg",
+          alt: "Flooring Floor Wodden Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Wodden Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772716/5_jmkvkv.jpg",
+          alt: "Flooring Floor Wodden Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Wodden Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772716/4_fjsm8y.png",
+          alt: "Flooring Floor Wodden Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Wodden Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772716/1_xehawy.jpg",
+          alt: "Flooring Floor Wodden Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Wodden Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772716/2_otrtqo.jpg",
+          alt: "Flooring Floor Wodden Tiles",
+        },
+        {
+          id: uuidv4(),
+          title: "Flooring Floor Wodden Tiles",
+          image:
+            "https://res.cloudinary.com/dbmv3jdwr/image/upload/v1767772715/3_g1lbck.jpg",
+          alt: "Flooring Floor Wodden Tiles",
+        },
+      ],
     },
   ],
   Elevations: [
@@ -217,12 +1099,6 @@ const mockData = {
   elevationData: [
     {
       id: uuidv4(),
-      title: "Modern Stone Elevation",
-      image:
-        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765965244/Gemini_Generated_Image_t3xoovt3xoovt3xo_wuvn0n.png",
-    },
-    {
-      id: uuidv4(),
       title: "Luxury Villa Elevation",
       image:
         "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765966319/Gemini_Generated_Image_w29r4qw29r4qw29r_ujgdaj.png",
@@ -254,26 +1130,6 @@ const mockData = {
     {
       id: uuidv4(),
       title: "landscaping Elevation Stone",
-      image:
-        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
-    },
-  ],
-  idolsData: [
-    {
-      id: uuidv4(),
-      title: "Ganesha Idol",
-      image:
-        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
-    },
-    {
-      id: uuidv4(),
-      title: "Ganesha Idol",
-      image:
-        "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
-    },
-    {
-      id: uuidv4(),
-      title: "Ganesha IdolS",
       image:
         "https://res.cloudinary.com/dl4viyuwh/image/upload/v1765973522/Gemini_Generated_Image_a8dmuqa8dmuqa8dm_1_dmj1na.png",
     },

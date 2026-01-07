@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 
@@ -36,14 +37,16 @@ const HeroSection = () => {
             >
               Crafting Luxury in Stone
             </motion.p>
-            <motion.button
-              className="px-6 sm:px-8 py-2 sm:py-3 border border-stone-gold text-stone-gold font-semibold hover:bg-stone-gold hover:text-stone-dark transition-colors rounded"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 1, delay: 1.2 }}
-            >
-              Explore
-            </motion.button>
+            <Link to="/products/fiber-art">
+              <motion.button
+                className="px-6 sm:px-8 py-2 sm:py-3 border border-stone-gold text-stone-gold font-semibold hover:bg-stone-gold hover:text-stone-dark transition-colors rounded"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1, delay: 1.2 }}
+              >
+                Explore
+              </motion.button>
+            </Link>
           </div>
         </div>
         <motion.div

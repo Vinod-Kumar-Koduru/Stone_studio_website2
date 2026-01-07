@@ -16,7 +16,6 @@ const Contact = () => {
     <>
       <div className=" bg-[url('https://res.cloudinary.com/dl4viyuwh/image/upload/v1765793936/41-black-veined-marble-pbr-texture-seamless_mkw1sz.jpg')]">
         <Navbar />
-
         {/* HERO SECTION */}
         <section className="relative h-[40vh] sm:h-[50vh] w-ful">
           <div className="absolute inset-0" />
@@ -47,30 +46,62 @@ const Contact = () => {
               {/* LEFT INFO */}
               <div className="space-y-8 text-sm sm:text-base">
                 <div>
-                  <h3 className="text-accent font-semibold mb-2">
+                  <motion.h3
+                    initial={{ opacity: 0, x: -50 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 1.2 }}
+                    className="text-accent font-semibold mb-2"
+                  >
                     STORE ADDRESS:
-                  </h3>
-                  <p>
+                  </motion.h3>
+                  <motion.p
+                    initial={{ opacity: 0, x: -50 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 1.2 }}
+                  >
                     8-9-388/34/7/5, Stone Studio,
                     <br />
                     Gulab Towers, Opp. Quality Marble,
                     <br />
                     Srinagar Colony, Hyderabad – 500073
-                  </p>
+                  </motion.p>
                 </div>
 
-                <div>
+                <motion.div
+                  initial={{ opacity: 0, x: -50 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 1.2 }}
+                >
                   <h3 className="text-accent font-semibold mb-2">
                     RECEPTION HOURS:
                   </h3>
                   <p>10:00 AM – 08:00 PM</p>
-                </div>
+                </motion.div>
 
-                <div>
-                  <h3 className="text-accent font-semibold mb-2">CONTACT:</h3>
-                  <p>+91 89198 49050</p>
-                  <p className="break-all">info@ganeshidol.com</p>
-                </div>
+                <motion.div>
+                  <motion.h3
+                    initial={{ opacity: 0, x: -50 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 1.2 }}
+                    className="text-accent font-semibold mb-2"
+                  >
+                    CONTACT:
+                  </motion.h3>
+                  <motion.p
+                    initial={{ opacity: 0, x: -50 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 1.2 }}
+                  >
+                    +91 89198 49050
+                  </motion.p>
+                  <motion.p
+                    initial={{ opacity: 0, x: -50 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 1.2 }}
+                  >
+                    info@ganeshidol.com
+                  </motion.p>
+                </motion.div>
 
                 <div className="flex items-center gap-6 mt-5 text-[#C96B32] text-3xl">
                   <a
@@ -101,14 +132,18 @@ const Contact = () => {
               </div>
 
               {/* RIGHT FORM */}
-              <div>
+              <motion.div
+                initial={{ opacity: 0, x: 50 }}
+                animate={{ opacity: 1, x: 0.2 }}
+                transition={{ duration: 1.2 }}
+              >
                 <h2 className="text-2xl font-semibold mb-4">Contact Me</h2>
                 <p className="text-xs text-muted-foreground mb-6">
                   Fields marked with an <span className="text-red-500">*</span>{" "}
                   are required
                 </p>
                 <ContactForm />
-              </div>
+              </motion.div>
             </div>
           </div>
         </section>

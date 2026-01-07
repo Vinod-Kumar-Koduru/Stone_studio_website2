@@ -1,7 +1,10 @@
 import React from "react";
+import { motion } from "framer-motion";
 import Navbar from "../Components/Navbar";
 import ElevationCardEle from "../Components/ElevationCardEle.jsx";
 import mockData from "../mockdata.js";
+import BottomCard from "../Components/BottomSection.jsx";
+import BottomFooter from "../Components/Footer.jsx";
 const ElevationDataIntial = mockData.elevationData;
 const ElevationStone = () => {
   return (
@@ -15,13 +18,23 @@ const ElevationStone = () => {
 
         <div className="relative z-10 h-full flex items-center justify-center text-center px-6">
           <div>
-            <h1 className="text-3xl sm:text-5xl font-bold text-white mb-3">
+            <motion.h1
+              initial={{ opacity: 0, x: -50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 1.2 }}
+              className="text-3xl sm:text-5xl font-bold text-white mb-3"
+            >
               Elevation Stone Designs
-            </h1>
-            <p className="text-gray-200 max-w-xl">
+            </motion.h1>
+            <motion.p
+              initial={{ opacity: 0, x: -50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 1.2 }}
+              className="text-gray-200 max-w-xl"
+            >
               Discover premium elevation stone designs crafted for modern and
               timeless architecture.
-            </p>
+            </motion.p>
           </div>
         </div>
       </section>
@@ -36,6 +49,8 @@ const ElevationStone = () => {
           </div>
         </div>
       </section>
+      <BottomCard />
+      <BottomFooter />
     </div>
   );
 };

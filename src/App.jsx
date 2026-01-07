@@ -15,7 +15,6 @@ function App() {
         <Route path="/flooring/:category" element={<Flooring />} />
         <Route path="/elevation-stones" element={<ElevationsList />} />
         <Route path="/contact" element={<Contact />} />
-
         <Route path="/about" element={<AboutUs />} />
       </Routes>
     </div>
